@@ -129,6 +129,7 @@ h1{font-size:20px;font-weight:800;margin-bottom:2px}
 <div id="tab-jb" style="display:none">
   <div class="updnote">🔴 AI 추천·수급 매 평일 저녁 5시(17:00) 자동 갱신 · 당일 확정 수급 기준 (Gemini)</div>
   <div class="card" id="regime"></div>
+  <div class="card" id="hikgate"></div>
   <div class="card" id="strong_jb"></div>
   <div class="card" id="idxrsi2"></div>
   <div class="card" id="riseup"></div>
@@ -139,7 +140,91 @@ h1{font-size:20px;font-weight:800;margin-bottom:2px}
 </div>
 
 <div id="tab-ex" style="display:none">
-  <div class="exseg"><button data-ex="lw" class="on">📘 래리 윌리엄스</button></div>
+  <div class="exseg"><button data-ex="lw" class="on">📘 래리 윌리엄스</button><button data-ex="hik">📗 홍인기</button><button data-ex="ck">📙 침착해</button></div>
+<div id="ex-hik" style="display:none">
+  <div class="updnote">📗 홍인기 전문가 — 시장 진단·매매 원칙 정리 (J 제공 요약 기준) · 수동 정리 2026-11-29</div>
+  <div class="card"><div class="ctitle"><span class="dot gdot"></span>👤 프로필</div>
+    <div class="mtxt">유튜브 <b>'대왕개미 홍인기'</b> 운영 · 『처음부터 시작하는 주식투자 단타전략』 저자 · 투자 경력 15년 차 <b>단기매매</b> 트레이더.<br>
+    KB증권 실전투자대회 <b>4회 연속 수상</b>, 예능 《개미는 오늘도 뚠뚠》 수익률 1위. 15만 원으로 시작해 10억을 만들었다고 밝힘(본인·출판사 소개 기준).<br>
+    <b>핵심 철학:</b> 원칙을 지키는 단기매매가 어려운 장에서도 리스크를 줄인다 — 시장 국면·외국인 수급을 먼저 보고 매매 여부를 정함.</div></div>
+  <div class="card"><div class="ctitle"><span class="dot gdot"></span>🩺 시장 진단</div>
+    <ul class="lwl">
+    <li>코스피가 <b>20일선 아래</b>에 머물러 있어 <b>보수적 매매</b>가 필요.</li>
+    <li>당분간 대형주보다 <b>테마주·중소형주 위주</b> 장세가 이어질 것으로 전망.</li>
+    <li>증시 하락의 주요 원인은 <b>수급 이슈</b>.</li>
+    <li>주도주가 부재한 하락장일수록 더 신중한 종목 선정과 대응이 필요.</li></ul></div>
+
+  <div class="card"><div class="ctitle"><span class="dot fdot"></span>🧭 장세별 매매 대상</div>
+    <table class="lwt"><tr><th>장세</th><th>매매 대상</th></tr>
+    <tr><td>대세상승장</td><td><b>지수 관련주</b> 매매 · 반도체가 주도주일 때는 <b>삼성전자·SK하이닉스</b></td></tr>
+    <tr><td>약세장</td><td><b>테마주·중소형주</b> 위주 장세 매매</td></tr></table></div>
+
+  <div class="card"><div class="ctitle"><span class="dot gdot"></span>📏 약세장 매매 원칙</div>
+    <ul class="lwl">
+    <li><b>외국인 수급</b>이 가장 중요 → 외국인이 <b>강하게 매도하는 날은 가급적 매매하지 않는다</b>.</li>
+    <li><b>오전장 중심</b>으로 매매 — 시간에 쫓기지 않아 심리적으로 유리.</li>
+    <li>오후장 매매는 시간이 촉박해 심리상태가 불리하다. 약세장에선 <b>오버나잇을 하지 않기</b> 때문(다음 날 갭하락 위험).</li>
+    <li><b>프리장보다 정규장</b> 시작 후 방향성을 확인하고 매매하는 것이 안전.</li>
+    <li>프리장은 주로 개인투자자가 매매 → 정규장과 방향성이 같을 수 없다.</li></ul></div>
+
+  <div class="card"><div class="ctitle"><span class="dot idot"></span>📒 이번 주 매매 사례</div>
+    <table class="lwt"><tr><th>종목</th><th>공략 방식</th></tr>
+    <tr><td>안랩<br>(보안 테마)</td><td>수요일 <b>장대양봉</b> 이후 <b>눌림목</b> → 다음 날 급등 구간 공략으로 수익</td></tr>
+    <tr><td>현대오토에버<br>(로봇 테마)</td><td>화요일 <b>장대양봉 발생 시 매수</b> → 매물 소화 과정을 활용해 <b>분할 매도</b>로 수익 실현</td></tr></table></div>
+
+  <div class="card"><div class="ctitle"><span class="dot fdot"></span>🔗 J 종베 매뉴얼과의 관계</div>
+    <ul class="lwl">
+    <li><b>일치</b>: 지수 국면별 종목 선택(상승장=지수견인 대형주 / 하락장=재료 중소형 개별주), 장대양봉 후 눌림 공략.</li>
+    <li><b>충돌</b>: 종베는 본질적으로 <b>오후 진입 + 오버나잇</b>. 홍인기 원칙상 약세장에선 오버나잇을 하지 않음.</li>
+    <li>→ 대시보드 종베 탭의 <b>'홍인기 게이트'</b>가 코스피 20일선·외국인 수급으로 그날 종베 가능/축소/관망을 자동 표시.</li></ul>
+    <div class="lwnote">※ 개인 전문가의 매매 관점 요약입니다. 통계 검정 전 관점이며 매매권유 아님.</div></div>
+</div>
+<div id="ex-ck" style="display:none">
+  <div class="updnote">📙 침착해 트레이더 — 종가베팅 철학·기준 정리 (만쥬 채널 출연 내용 기준) · 수동 정리 2026-11-29</div>
+  <div class="card"><div class="ctitle"><span class="dot gdot"></span>👤 프로필</div>
+    <div class="mtxt">직장인 시절 <b>종가베팅</b>으로 시작 → 전업 트레이더 → 누적 수익 <b>1,100억</b>(본인 언급). 유튜브 만쥬 채널 출연.<br>
+    <b>핵심 철학: "시황 &gt; 수급 &gt; 차트"</b> — 차트는 가장 마지막. 시장 맥락과 돈의 흐름이 먼저.</div></div>
+
+  <div class="card"><div class="ctitle"><span class="dot fdot"></span>1️⃣ 종목 선정 순서: 시황 → 수급 → 차트</div>
+    <ul class="lwl">
+    <li>오늘 시장을 지배하는 <b>섹터·재료</b>가 무엇인지 먼저 확인.</li>
+    <li>그 섹터 안에서 외인·기관 <b>수급이 실제로 들어오는</b> 종목으로 압축.</li>
+    <li>차트(신고점 근처, 물량 소화 흔적)는 <b>최종 확인</b> 단계.</li></ul></div>
+
+  <div class="card"><div class="ctitle"><span class="dot gdot"></span>2️⃣ 종목 규모: 거래대금 조 단위 주도주</div>
+    <ul class="lwl">
+    <li>조선·방산·반도체·바이오 대형주처럼 거래대금이 <b>조 단위</b>로 터지는 주도주에서만 매매.</li>
+    <li>소형주·테마주 <b>추격 금지</b>. (J 필터 시총 1조+·거래대금 상위 50위와 일치)</li></ul></div>
+
+  <div class="card"><div class="ctitle"><span class="dot idot"></span>3️⃣ 매매 타이밍: 오전 관찰 → 오후 후반 진입</div>
+    <table class="lwt"><tr><th>시간</th><th>행동</th></tr>
+    <tr><td>오전장</td><td>힘 있게 오르는 종목을 <b>후보로만</b> 등록, 웬만하면 매수 안 함</td></tr>
+    <tr><td>15:00~15:20</td><td>강한 수급이 계속 들어오거나 <b>중요 가격대</b>를 지키는 종목 매수</td></tr>
+    <tr><td>15:20~15:30</td><td>시계호가(단일가) 시장가 진입</td></tr>
+    <tr><td>다음 날</td><td><b>갭 상승</b> 또는 오전 추세 상승에서 매도</td></tr></table></div>
+
+  <div class="card"><div class="ctitle"><span class="dot fdot"></span>4️⃣ 수급 체크 포인트</div>
+    <ul class="lwl">
+    <li>외인·기관이 <b>당일 폭발 매수 후 다음날 바로 이탈</b>하는 종목은 제외.</li>
+    <li><b>며칠째 꾸준히 사 모으는</b> 패턴이 핵심 타겟.</li>
+    <li>다음날 갭이 불확실해도 <b>추가 상승 근거</b>(뉴스 연속성·수급 지속)가 있으면 진입 가능.</li></ul></div>
+
+  <div class="card"><div class="ctitle"><span class="dot gdot"></span>5️⃣ 리스크 관리</div>
+    <div class="mod"><span class="badge g-red">즉시 손절</span><div class="mtxt">예상 못한 악재(뉴스·리포트) → 손실 폭 무관 즉시 손절. "소설 쓰지 말고 원칙대로 자른다."</div></div>
+    <div class="mod" style="margin-top:8px"><span class="badge g-mid">비중 50%</span><div class="mtxt">장이 불안정하면 종가베팅 비중을 절반으로 줄여 운용.</div></div>
+    <div class="mod" style="margin-top:8px"><span class="badge g-red">물타기 금지</span><div class="mtxt">처음 정한 투입 금액을 절대 늘리지 않는다.</div></div>
+    <div class="mod" style="margin-top:8px"><span class="badge g-on">유연한 비중</span><div class="mtxt">확신 부족하면 비중 낮추고, 상황이 좋아지면 다시 진입.</div></div></div>
+
+  <div class="card"><div class="ctitle"><span class="dot idot"></span>✅ 종베 추천 체크리스트 (J 매뉴얼 통합)</div>
+    <ul class="lwl">
+    <li>① <b>시황</b>: 오늘 시장 주도 섹터인가?</li>
+    <li>② <b>수급</b>: 외인·기관이 꾸준히 매집 중인가? (당일 폭발 후 이탈 아님)</li>
+    <li>③ <b>뉴스 연속성</b>: 다음 분기·이벤트로 이어지는 재료인가?</li>
+    <li>④ <b>규모</b>: 시총 1조+ · 거래대금 상위 50위 이내?</li>
+    <li>⑤ <b>차트</b>: 신고점 근처 / 물량 소화 / 박스 상단 돌파 시도?</li>
+    <li>⑥ <b>비중</b>: 장 불안정 시 50% 비중.</li></ul>
+    <div class="lwnote">※ 침착해 본인 매매 철학 요약이며 수익 수치는 본인 언급 기준. 매매권유 아님.</div></div>
+</div>
 <div id="ex-lw">
   <div class="updnote">📘 래리 윌리엄스 인터뷰 정리 (글로벌 초대석 1·2부, 미 중간선거 하루 전 녹화) · 수동 정리 2026-11-22</div>
   <div class="card"><div class="ctitle"><span class="dot gdot"></span>👤 인터뷰 개요</div>
@@ -944,6 +1029,34 @@ const REGIME = {"asof": "2026-11-27", "px": 4915.68, "ma20": 5154.25, "ma60": 60
     `<div class="mod" style="margin:4px 0 6px"><span class="badge ${m[1]}">${m[0]}</span><div class="mtxt">${m[2]}</div></div>`+
     `<div class="mtxt" style="font-size:11.5px;color:#656d76">코스피 <b style="color:${pos}">${REGIME.px.toLocaleString()}</b> · 20일선 ${REGIME.ma20.toLocaleString()} · 60일선 ${REGIME.ma60.toLocaleString()}</div>`+
     `<div class="disc">코스피 20/60일 이동평균 배열로 국면 자동 판단(참고용). 종목 성격 선택 가이드일 뿐 매매권유 아님.</div>`;
+})();
+
+// ── 📗 홍인기 게이트 (자동) — 코스피 20일선 × 외국인 수급 → 그날 종베 가능/축소/관망 ──
+(function(){
+  const el=document.getElementById('hikgate'); if(!el) return;
+  const T='<div class="ctitle">📗 홍인기 게이트 — 오늘 종베 해도 되나?</div>';
+  if(!REGIME || !REGIME.reg || !REGIME.ma20){ el.innerHTML=T+'<div class="mtxt" style="color:#8c959f">갱신 대기 — 장 마감 후 자동 판단됩니다.</div>'; return; }
+  const inv=(typeof INV!=='undefined'&&INV)||{};
+  const ks=(inv.kospi||{}).f, kq=(inv.kosdaq||{}).f, fu=((inv.fut)||{}).f;
+  const spot=(ks!=null||kq!=null)?((ks||0)+(kq||0)):null;
+  const SPOT_TH=-3000, FUT_TH=-5000;   // '외국인 강매도' 임계(억) — 임의 설정, 조정 가능
+  const weak = REGIME.px < REGIME.ma20;
+  const bull = !weak && REGIME.reg==='상승';
+  const spotSell = spot!=null && spot<=SPOT_TH, futSell = fu!=null && fu<=FUT_TH;
+  const fmt=v=>v==null?'-':((v>0?'+':'')+v.toLocaleString()+'억');
+  let badge,cls,msg;
+  if(weak && spotSell && futSell){ badge='🔴 관망'; cls='g-red'; msg='약세장 + 외국인 현물·선물 동반 강매도 → <b>매매 자제일</b>. 종베(오버나잇) 패스.'; }
+  else if(weak && (spotSell||futSell)){ badge='🔴 관망 권고'; cls='g-red'; msg='약세장 + 외국인 '+(spotSell?'현물':'선물')+' 강매도 → 홍인기 원칙상 <b>가급적 매매하지 않는 날</b>. 하더라도 극소 비중.'; }
+  else if(weak){ badge='🟡 축소'; cls='g-mid'; msg='코스피 <b>20일선 아래(약세장)</b> → 홍인기 원칙은 <b>오버나잇 자제·오전장 중심</b>. 종베 한다면 비중 50% 이하, 재료 있는 <b>테마·중소형</b>만. 대안: 다음 날 <b>정규장 방향 확인 후 오전 눌림</b> 공략.'; }
+  else if(bull){ badge='🟢 가능'; cls='g-on'; msg='대세상승 국면 → <b>지수 관련주</b> 종베. 반도체 주도 시 <b>삼성전자·SK하이닉스</b> 우선.'; }
+  else { badge='🟢 가능(선별)'; cls='g-on'; msg='코스피 20일선 위 · 외국인 강매도 아님 → 종베 가능. 주도 테마의 재료주 위주로 선별.'; }
+  if(!weak && (spotSell||futSell)) msg+=' 단, 외국인 '+(spotSell?'현물':'선물')+' 강매도 → 비중 축소.';
+  const pc=weak?'#0969da':'#d6213a';
+  el.innerHTML=T+
+    `<div class="mod" style="margin:4px 0 6px"><span class="badge ${cls}">${badge}</span><div class="mtxt">${msg}</div></div>`+
+    `<div class="mtxt" style="font-size:11.5px;color:#656d76">코스피 <b style="color:${pc}">${REGIME.px.toLocaleString()}</b> vs 20일선 ${REGIME.ma20.toLocaleString()} (${weak?'아래':'위'}) · 외인 현물(코스피+코스닥) <b>${fmt(spot)}</b> · 외인 선물 <b>${fmt(fu)}</b> <span style="color:#8c959f">(${inv.asof||REGIME.asof})</span></div>`+
+    `<div class="mtxt" style="font-size:11.5px;margin-top:6px">☐ 장대양봉 다음 날 <b>눌림목</b>인가 (안랩·현대오토에버 사례) ☐ 프리장 말고 <b>정규장 방향</b> 확인했나 ☐ 약세장이면 오버나잇 비중 줄였나</div>`+
+    `<div class="disc">홍인기 원칙(전문가조언 탭) 자동 적용. 강매도 임계 = 현물 ${SPOT_TH.toLocaleString()}억·선물 ${FUT_TH.toLocaleString()}억 이하(임의 설정). 참고용·매매권유 아님.</div>`;
 })();
 
 // ── 🎲 익일 상승 우호 스코어 (자동) — 강3·중2·약1 가중 ──
